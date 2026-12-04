@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-03T06:41:17Z" count="95">
+<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-04T08:28:27Z" count="93">
   <vehicle>
     <vehicle_id>350</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/350/Audi+A3+Sportback</url>
@@ -1592,7 +1592,7 @@
     <body_type>Hatchback</body_type>
     <body_type_code>VLP_Htckb</body_type_code>
     <color>Preto</color>
-    <price_eur>32950</price_eur>
+    <price_eur>33950</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
     <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/284/N202603231156232751.jpg</cover_image>
@@ -1662,7 +1662,7 @@
     <body_type>Berlina</body_type>
     <body_type_code>VLP_Sdn</body_type_code>
     <color>Preto</color>
-    <price_eur>33500</price_eur>
+    <price_eur>32450</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
     <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/298/N202610231236166733.jpg</cover_image>
@@ -1697,7 +1697,7 @@
     <body_type>Berlina</body_type>
     <body_type_code>VLP_Sdn</body_type_code>
     <color>Branco</color>
-    <price_eur>34950</price_eur>
+    <price_eur>33950</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
     <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/189/N202607031227091635.jpg</cover_image>
@@ -1732,7 +1732,7 @@
     <body_type>Berlina</body_type>
     <body_type_code>VLP_Sdn</body_type_code>
     <color>Preto</color>
-    <price_eur>34950</price_eur>
+    <price_eur>33950</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
     <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/277/N202607021637478037.jpg</cover_image>
@@ -1802,7 +1802,7 @@
     <body_type>Berlina</body_type>
     <body_type_code>VLP_Sdn</body_type_code>
     <color>Preto</color>
-    <price_eur>52950</price_eur>
+    <price_eur>49950</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
     <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/343/N202607281811174901.jpg</cover_image>
@@ -2206,76 +2206,6 @@
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
   <vehicle>
-    <vehicle_id>40</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/40/Peugeot+2008</url>
-    <segment>Ligeiro de Passageiros</segment>
-    <make>Peugeot</make>
-    <model>2008</model>
-    <version>1.2 PureTech Allure</version>
-    <year>2024</year>
-    <registration>2024-12</registration>
-    <mileage_km>30000</mileage_km>
-    <fuel_type>Gasolina</fuel_type>
-    <transmission>Manual</transmission>
-    <power_hp>102</power_hp>
-    <seats>5</seats>
-    <body_type>SUV</body_type>
-    <body_type_code>VLP_SUV</body_type_code>
-    <color>Cinzento</color>
-    <price_eur>19950</price_eur>
-    <price_on_request>false</price_on_request>
-    <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/40/N202603251700145736.jpg</cover_image>
-    <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/N202603251700145736.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124049001.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124050002.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124050003.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051004.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051005.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051006.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052007.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052008.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052009.jpg</image>
-    </images>
-    <dealer>Valpi Motor Gandra</dealer>
-  </vehicle>
-  <vehicle>
-    <vehicle_id>312</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/312/Peugeot+2008</url>
-    <segment>Ligeiro de Passageiros</segment>
-    <make>Peugeot</make>
-    <model>2008</model>
-    <version>1.2 PureTech Allure</version>
-    <year>2024</year>
-    <registration>2024-12</registration>
-    <mileage_km>35000</mileage_km>
-    <fuel_type>Gasolina</fuel_type>
-    <transmission>Manual</transmission>
-    <power_hp>102</power_hp>
-    <seats>5</seats>
-    <body_type>SUV</body_type>
-    <body_type_code>VLP_SUV</body_type_code>
-    <color>Preto</color>
-    <price_eur>19950</price_eur>
-    <price_on_request>false</price_on_request>
-    <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</cover_image>
-    <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714377953.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714292744.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714298343.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714317646.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714255439.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714227136.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714218035.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714217234.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714201033.jpg</image>
-    </images>
-    <dealer>Valpi Motor Gandra</dealer>
-  </vehicle>
-  <vehicle>
     <vehicle_id>313</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/313/Peugeot+2008</url>
     <segment>Ligeiro de Passageiros</segment>
@@ -2284,7 +2214,7 @@
     <version>1.2 PureTech Allure</version>
     <year>2024</year>
     <registration>2024-12</registration>
-    <mileage_km>33000</mileage_km>
+    <mileage_km>60000</mileage_km>
     <fuel_type>Gasolina</fuel_type>
     <transmission>Manual</transmission>
     <power_hp>102</power_hp>

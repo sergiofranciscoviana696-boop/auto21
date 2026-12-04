@@ -1783,7 +1783,7 @@
 <drivetrain>FWD</drivetrain>
 <exterior_color>Preto</exterior_color>
 <condition>EXCELLENT</condition>
-<price>32950 EUR</price>
+<price>33950 EUR</price>
 <address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
 <latitude>41.18867484187807</latitude>
 <longitude>-8.442489057671049</longitude>
@@ -1794,7 +1794,7 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Híbrido Plug-in</custom_label_1>
 <custom_label_2>60 000 km</custom_label_2>
-<custom_label_3>32.950 €</custom_label_3>
+<custom_label_3>33.950 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>299</vehicle_id>
@@ -1861,7 +1861,7 @@
 <drivetrain>FWD</drivetrain>
 <exterior_color>Preto</exterior_color>
 <condition>EXCELLENT</condition>
-<price>33500 EUR</price>
+<price>32450 EUR</price>
 <address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
 <latitude>41.18867484187807</latitude>
 <longitude>-8.442489057671049</longitude>
@@ -1872,7 +1872,7 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Híbrido Plug-in</custom_label_1>
 <custom_label_2>45 000 km</custom_label_2>
-<custom_label_3>33.500 €</custom_label_3>
+<custom_label_3>32.450 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>189</vehicle_id>
@@ -1900,7 +1900,7 @@
 <drivetrain>FWD</drivetrain>
 <exterior_color>Branco</exterior_color>
 <condition>EXCELLENT</condition>
-<price>34950 EUR</price>
+<price>33950 EUR</price>
 <address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
 <latitude>41.18867484187807</latitude>
 <longitude>-8.442489057671049</longitude>
@@ -1911,7 +1911,7 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Híbrido Plug-in</custom_label_1>
 <custom_label_2>50 000 km</custom_label_2>
-<custom_label_3>34.950 €</custom_label_3>
+<custom_label_3>33.950 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>277</vehicle_id>
@@ -1939,7 +1939,7 @@
 <drivetrain>FWD</drivetrain>
 <exterior_color>Preto</exterior_color>
 <condition>EXCELLENT</condition>
-<price>34950 EUR</price>
+<price>33950 EUR</price>
 <address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
 <latitude>41.18867484187807</latitude>
 <longitude>-8.442489057671049</longitude>
@@ -1950,7 +1950,7 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Híbrido Plug-in</custom_label_1>
 <custom_label_2>40 000 km</custom_label_2>
-<custom_label_3>34.950 €</custom_label_3>
+<custom_label_3>33.950 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>362</vehicle_id>
@@ -2017,7 +2017,7 @@
 <drivetrain>RWD</drivetrain>
 <exterior_color>Preto</exterior_color>
 <condition>EXCELLENT</condition>
-<price>52950 EUR</price>
+<price>49950 EUR</price>
 <address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
 <latitude>41.18867484187807</latitude>
 <longitude>-8.442489057671049</longitude>
@@ -2028,7 +2028,7 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Híbrido Plug-in</custom_label_1>
 <custom_label_2>45 000 km</custom_label_2>
-<custom_label_3>52.950 €</custom_label_3>
+<custom_label_3>49.950 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>44</vehicle_id>
@@ -2489,93 +2489,15 @@
 <custom_label_3>32.950 €</custom_label_3>
 </listing>
 <listing>
-<vehicle_id>40</vehicle_id>
-<vehicle_offer_id>40</vehicle_offer_id>
-<title>Peugeot 2008 1.2 PureTech Allure</title>
-<description>Peugeot 2008 1.2 PureTech Allure · 2024 · 30 000 km · Gasolina · Manual</description>
-<url>https://www.valpimotor.pt/viaturas/40/Peugeot+2008</url>
-<make>Peugeot</make>
-<model>2008</model>
-<year>2024</year>
-<mileage><value>30000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/N202603251700145736.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124049001.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124050002.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124050003.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051004.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051005.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124051006.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052007.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052008.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/40/20251112124052009.jpg</url><tag>Exterior</tag></image>
-<body_style>SUV</body_style>
-<fuel_type>GASOLINE</fuel_type>
-<transmission>MANUAL</transmission>
-<drivetrain>FWD</drivetrain>
-<exterior_color>Cinzento</exterior_color>
-<condition>EXCELLENT</condition>
-<price>19950 EUR</price>
-<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
-<latitude>41.18867484187807</latitude>
-<longitude>-8.442489057671049</longitude>
-<availability>AVAILABLE</availability>
-<date_first_on_lot>2024-12-01</date_first_on_lot>
-<state_of_vehicle>USED</state_of_vehicle>
-<dealer_id>1</dealer_id>
-<custom_label_0>passageiros</custom_label_0>
-<custom_label_1>Gasolina</custom_label_1>
-<custom_label_2>30 000 km</custom_label_2>
-<custom_label_3>19.950 €</custom_label_3>
-</listing>
-<listing>
-<vehicle_id>312</vehicle_id>
-<vehicle_offer_id>312</vehicle_offer_id>
-<title>Peugeot 2008 1.2 PureTech Allure</title>
-<description>Peugeot 2008 1.2 PureTech Allure · 2024 · 35 000 km · Gasolina · Manual</description>
-<url>https://www.valpimotor.pt/viaturas/312/Peugeot+2008</url>
-<make>Peugeot</make>
-<model>2008</model>
-<year>2024</year>
-<mileage><value>35000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714377953.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714292744.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714298343.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714317646.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714255439.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714227136.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714218035.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714217234.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714201033.jpg</url><tag>Exterior</tag></image>
-<body_style>SUV</body_style>
-<fuel_type>GASOLINE</fuel_type>
-<transmission>MANUAL</transmission>
-<drivetrain>FWD</drivetrain>
-<exterior_color>Preto</exterior_color>
-<condition>EXCELLENT</condition>
-<price>19950 EUR</price>
-<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
-<latitude>41.18867484187807</latitude>
-<longitude>-8.442489057671049</longitude>
-<availability>AVAILABLE</availability>
-<date_first_on_lot>2024-12-01</date_first_on_lot>
-<state_of_vehicle>USED</state_of_vehicle>
-<dealer_id>1</dealer_id>
-<custom_label_0>passageiros</custom_label_0>
-<custom_label_1>Gasolina</custom_label_1>
-<custom_label_2>35 000 km</custom_label_2>
-<custom_label_3>19.950 €</custom_label_3>
-</listing>
-<listing>
 <vehicle_id>313</vehicle_id>
 <vehicle_offer_id>313</vehicle_offer_id>
 <title>Peugeot 2008 1.2 PureTech Allure</title>
-<description>Peugeot 2008 1.2 PureTech Allure · 2024 · 33 000 km · Gasolina · Manual</description>
+<description>Peugeot 2008 1.2 PureTech Allure · 2024 · 60 000 km · Gasolina · Manual</description>
 <url>https://www.valpimotor.pt/viaturas/313/Peugeot+2008</url>
 <make>Peugeot</make>
 <model>2008</model>
 <year>2024</year>
-<mileage><value>33000</value><unit>KM</unit></mileage>
+<mileage><value>60000</value><unit>KM</unit></mileage>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/202611261238371709_1200.jpeg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816389236.jpg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816286824.jpg</url><tag>Exterior</tag></image>
@@ -2602,7 +2524,7 @@
 <dealer_id>1</dealer_id>
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Gasolina</custom_label_1>
-<custom_label_2>33 000 km</custom_label_2>
+<custom_label_2>60 000 km</custom_label_2>
 <custom_label_3>19.950 €</custom_label_3>
 </listing>
 <listing>
