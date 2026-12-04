@@ -705,45 +705,6 @@
 <custom_label_3>13.950 €</custom_label_3>
 </listing>
 <listing>
-<vehicle_id>366</vehicle_id>
-<vehicle_offer_id>366</vehicle_offer_id>
-<title>Fiat 500X 1.0 FireFly Cross</title>
-<description>Fiat 500X 1.0 FireFly Cross · 2023 · 40 000 km · Gasolina · Manual</description>
-<url>https://www.valpimotor.pt/viaturas/366/Fiat+500X</url>
-<make>Fiat</make>
-<model>500X</model>
-<year>2023</year>
-<mileage><value>40000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231804491401.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805387104.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805388203.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805386205.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805419018.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805422821.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805438924.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805426422.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805421719.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805423420.jpg</url><tag>Exterior</tag></image>
-<body_style>SUV</body_style>
-<fuel_type>GASOLINE</fuel_type>
-<transmission>MANUAL</transmission>
-<drivetrain>FWD</drivetrain>
-<exterior_color>Preto</exterior_color>
-<condition>EXCELLENT</condition>
-<price>15950 EUR</price>
-<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
-<latitude>41.18867484187807</latitude>
-<longitude>-8.442489057671049</longitude>
-<availability>AVAILABLE</availability>
-<date_first_on_lot>2023-03-01</date_first_on_lot>
-<state_of_vehicle>USED</state_of_vehicle>
-<dealer_id>1</dealer_id>
-<custom_label_0>passageiros</custom_label_0>
-<custom_label_1>Gasolina</custom_label_1>
-<custom_label_2>40 000 km</custom_label_2>
-<custom_label_3>15.950 €</custom_label_3>
-</listing>
-<listing>
 <vehicle_id>368</vehicle_id>
 <vehicle_offer_id>368</vehicle_offer_id>
 <title>Fiat Doblo 1.5 BlueHDi Curta</title>
@@ -1173,45 +1134,6 @@
 <custom_label_3>13.950 €</custom_label_3>
 </listing>
 <listing>
-<vehicle_id>240</vehicle_id>
-<vehicle_offer_id>240</vehicle_offer_id>
-<title>Ford Focus 1.0 EcoBoost MHEV ST-Line</title>
-<description>Ford Focus 1.0 EcoBoost MHEV ST-Line · 2024 · 45 000 km · Gasolina · Manual</description>
-<url>https://www.valpimotor.pt/viaturas/240/Ford+Focus</url>
-<make>Ford</make>
-<model>Focus</model>
-<year>2024</year>
-<mileage><value>45000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141709572002.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713592703.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713599104.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714002107.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713596802.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713597005.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714003008.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714003509.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714011912.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714005906.jpg</url><tag>Exterior</tag></image>
-<body_style>HATCHBACK</body_style>
-<fuel_type>GASOLINE</fuel_type>
-<transmission>MANUAL</transmission>
-<drivetrain>FWD</drivetrain>
-<exterior_color>Branco</exterior_color>
-<condition>EXCELLENT</condition>
-<price>18950 EUR</price>
-<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
-<latitude>41.18867484187807</latitude>
-<longitude>-8.442489057671049</longitude>
-<availability>AVAILABLE</availability>
-<date_first_on_lot>2024-01-01</date_first_on_lot>
-<state_of_vehicle>USED</state_of_vehicle>
-<dealer_id>1</dealer_id>
-<custom_label_0>passageiros</custom_label_0>
-<custom_label_1>Gasolina</custom_label_1>
-<custom_label_2>45 000 km</custom_label_2>
-<custom_label_3>18.950 €</custom_label_3>
-</listing>
-<listing>
 <vehicle_id>56</vehicle_id>
 <vehicle_offer_id>56</vehicle_offer_id>
 <title>Ford Focus SW 1.0 EcoBoost MHEV ST-Line</title>
@@ -1288,6 +1210,45 @@
 <custom_label_1>Gasolina</custom_label_1>
 <custom_label_2>35 000 km</custom_label_2>
 <custom_label_3>20.950 €</custom_label_3>
+</listing>
+<listing>
+<vehicle_id>365</vehicle_id>
+<vehicle_offer_id>365</vehicle_offer_id>
+<title>Ford Focus SW 1.5 TDCi EcoBlue ST-Line X Aut.</title>
+<description>Ford Focus SW 1.5 TDCi EcoBlue ST-Line X Aut. · 2025 · 55 000 km · Diesel · Automática</description>
+<url>https://www.valpimotor.pt/viaturas/365/Ford+Focus+SW</url>
+<make>Ford</make>
+<model>Focus SW</model>
+<year>2025</year>
+<mileage><value>55000</value><unit>KM</unit></mileage>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051161701.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051356103.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051354704.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051351805.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051387319.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231105383622.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051358306.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051394621.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051383517.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051392022.jpg</url><tag>Exterior</tag></image>
+<body_style>WAGON</body_style>
+<fuel_type>DIESEL</fuel_type>
+<transmission>AUTOMATIC</transmission>
+<drivetrain>FWD</drivetrain>
+<exterior_color>Cinzento escuro</exterior_color>
+<condition>EXCELLENT</condition>
+<price>23950 EUR</price>
+<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
+<latitude>41.18867484187807</latitude>
+<longitude>-8.442489057671049</longitude>
+<availability>AVAILABLE</availability>
+<date_first_on_lot>2025-01-01</date_first_on_lot>
+<state_of_vehicle>USED</state_of_vehicle>
+<dealer_id>1</dealer_id>
+<custom_label_0>passageiros</custom_label_0>
+<custom_label_1>Diesel</custom_label_1>
+<custom_label_2>55 000 km</custom_label_2>
+<custom_label_3>23.950 €</custom_label_3>
 </listing>
 <listing>
 <vehicle_id>52</vehicle_id>
@@ -2498,7 +2459,6 @@
 <model>2008</model>
 <year>2024</year>
 <mileage><value>60000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/202611261238371709_1200.jpeg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816389236.jpg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816286824.jpg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816321728.jpg</url><tag>Exterior</tag></image>
@@ -2525,6 +2485,45 @@
 <custom_label_0>passageiros</custom_label_0>
 <custom_label_1>Gasolina</custom_label_1>
 <custom_label_2>60 000 km</custom_label_2>
+<custom_label_3>19.950 €</custom_label_3>
+</listing>
+<listing>
+<vehicle_id>312</vehicle_id>
+<vehicle_offer_id>312</vehicle_offer_id>
+<title>Peugeot 2008 1.2 PureTech Allure</title>
+<description>Peugeot 2008 1.2 PureTech Allure · 2024 · 50 000 km · Gasolina · Manual</description>
+<url>https://www.valpimotor.pt/viaturas/312/Peugeot+2008</url>
+<make>Peugeot</make>
+<model>2008</model>
+<year>2024</year>
+<mileage><value>50000</value><unit>KM</unit></mileage>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714377953.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714292744.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714298343.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714317646.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714255439.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714227136.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714218035.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714217234.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714201033.jpg</url><tag>Exterior</tag></image>
+<body_style>SUV</body_style>
+<fuel_type>GASOLINE</fuel_type>
+<transmission>MANUAL</transmission>
+<drivetrain>FWD</drivetrain>
+<exterior_color>Preto</exterior_color>
+<condition>EXCELLENT</condition>
+<price>19950 EUR</price>
+<address format="simple"><component name="addr1">Av. Joaquim Ribeiro da Mota 256 Gandra</component><component name="city">Paredes</component><component name="region">Porto</component><component name="postal_code">4585-166</component><component name="country">PT</component></address>
+<latitude>41.18867484187807</latitude>
+<longitude>-8.442489057671049</longitude>
+<availability>AVAILABLE</availability>
+<date_first_on_lot>2024-12-01</date_first_on_lot>
+<state_of_vehicle>USED</state_of_vehicle>
+<dealer_id>1</dealer_id>
+<custom_label_0>passageiros</custom_label_0>
+<custom_label_1>Gasolina</custom_label_1>
+<custom_label_2>50 000 km</custom_label_2>
 <custom_label_3>19.950 €</custom_label_3>
 </listing>
 <listing>

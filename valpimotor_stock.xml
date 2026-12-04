@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-04T08:28:27Z" count="93">
+<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-04T21:53:29Z" count="93">
   <vehicle>
     <vehicle_id>350</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/350/Audi+A3+Sportback</url>
@@ -631,41 +631,6 @@
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
   <vehicle>
-    <vehicle_id>366</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/366/Fiat+500X</url>
-    <segment>Ligeiro de Passageiros</segment>
-    <make>Fiat</make>
-    <model>500X</model>
-    <version>1.0 FireFly Cross</version>
-    <year>2023</year>
-    <registration>2023-03</registration>
-    <mileage_km>40000</mileage_km>
-    <fuel_type>Gasolina</fuel_type>
-    <transmission>Manual</transmission>
-    <power_hp>120</power_hp>
-    <seats>5</seats>
-    <body_type>SUV</body_type>
-    <body_type_code>VLP_SUV</body_type_code>
-    <color>Preto</color>
-    <price_eur>15950</price_eur>
-    <price_on_request>false</price_on_request>
-    <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231804491401.jpg</cover_image>
-    <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231804491401.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805387104.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805388203.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805386205.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805419018.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805422821.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805438924.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805426422.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805421719.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/366/N202610231805423420.jpg</image>
-    </images>
-    <dealer>Valpi Motor Gandra</dealer>
-  </vehicle>
-  <vehicle>
     <vehicle_id>368</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/368/Fiat+Doblo</url>
     <segment>Ligeiro de Mercadorias</segment>
@@ -1051,41 +1016,6 @@
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
   <vehicle>
-    <vehicle_id>240</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/240/Ford+Focus</url>
-    <segment>Ligeiro de Passageiros</segment>
-    <make>Ford</make>
-    <model>Focus</model>
-    <version>1.0 EcoBoost MHEV ST-Line</version>
-    <year>2024</year>
-    <registration>2024-01</registration>
-    <mileage_km>45000</mileage_km>
-    <fuel_type>Gasolina</fuel_type>
-    <transmission>Manual</transmission>
-    <power_hp>125</power_hp>
-    <seats>5</seats>
-    <body_type>Hatchback</body_type>
-    <body_type_code>VLP_Htckb</body_type_code>
-    <color>Branco</color>
-    <price_eur>18950</price_eur>
-    <price_on_request>false</price_on_request>
-    <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141709572002.jpg</cover_image>
-    <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141709572002.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713592703.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713599104.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714002107.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713596802.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141713597005.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714003008.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714003509.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714011912.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/240/N202607141714005906.jpg</image>
-    </images>
-    <dealer>Valpi Motor Gandra</dealer>
-  </vehicle>
-  <vehicle>
     <vehicle_id>56</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/56/Ford+Focus+SW</url>
     <segment>Ligeiro de Passageiros</segment>
@@ -1152,6 +1082,41 @@
       <image>https://www.auto21.pt/valpi/imagens_viaturas/283/20260223154140007.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/283/20260223154140008.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/283/20260223154140009.jpg</image>
+    </images>
+    <dealer>Valpi Motor Gandra</dealer>
+  </vehicle>
+  <vehicle>
+    <vehicle_id>365</vehicle_id>
+    <url>https://www.valpimotor.pt/viaturas/365/Ford+Focus+SW</url>
+    <segment>Ligeiro de Passageiros</segment>
+    <make>Ford</make>
+    <model>Focus SW</model>
+    <version>1.5 TDCi EcoBlue ST-Line X Aut.</version>
+    <year>2025</year>
+    <registration>2025-01</registration>
+    <mileage_km>55000</mileage_km>
+    <fuel_type>Diesel</fuel_type>
+    <transmission>Automática</transmission>
+    <power_hp>115</power_hp>
+    <seats>5</seats>
+    <body_type>Carrinha</body_type>
+    <body_type_code>VLP_STW</body_type_code>
+    <color>Cinzento escuro</color>
+    <price_eur>23950</price_eur>
+    <price_on_request>false</price_on_request>
+    <availability>Disponível</availability>
+    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051161701.jpg</cover_image>
+    <images>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051161701.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051356103.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051354704.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051351805.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051387319.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231105383622.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051358306.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051394621.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051383517.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/365/N202610231051392022.jpg</image>
     </images>
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
@@ -2225,9 +2190,9 @@
     <price_eur>19950</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/313/202611261238371709_1200.jpeg</cover_image>
+    <cover_image>https://auto21.cloud/valpi/imagens_viaturas/313/202612041142493713_1200.jpeg</cover_image>
     <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/313/202611261238371709_1200.jpeg</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/313/202612041142493713_1200.jpeg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816389236.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816286824.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816321728.jpg</image>
@@ -2237,6 +2202,41 @@
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816212216.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816177412.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/313/N202603191816189513.jpg</image>
+    </images>
+    <dealer>Valpi Motor Gandra</dealer>
+  </vehicle>
+  <vehicle>
+    <vehicle_id>312</vehicle_id>
+    <url>https://www.valpimotor.pt/viaturas/312/Peugeot+2008</url>
+    <segment>Ligeiro de Passageiros</segment>
+    <make>Peugeot</make>
+    <model>2008</model>
+    <version>1.2 PureTech Allure</version>
+    <year>2024</year>
+    <registration>2024-12</registration>
+    <mileage_km>50000</mileage_km>
+    <fuel_type>Gasolina</fuel_type>
+    <transmission>Manual</transmission>
+    <power_hp>102</power_hp>
+    <seats>5</seats>
+    <body_type>SUV</body_type>
+    <body_type_code>VLP_SUV</body_type_code>
+    <color>Preto</color>
+    <price_eur>19950</price_eur>
+    <price_on_request>false</price_on_request>
+    <availability>Disponível</availability>
+    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</cover_image>
+    <images>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603201232524022.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714377953.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714292744.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714298343.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714317646.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714255439.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714227136.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714218035.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714217234.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/312/N202603181714201033.jpg</image>
     </images>
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
