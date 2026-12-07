@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-06T15:26:17Z" count="93">
+<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-07T18:51:18Z" count="94">
   <vehicle>
     <vehicle_id>350</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/350/Audi+A3+Sportback</url>
@@ -2447,6 +2447,41 @@
       <image>https://www.auto21.pt/valpi/imagens_viaturas/158/20251112124309008.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/158/20251112124309009.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/158/20251112124310010.jpg</image>
+    </images>
+    <dealer>Valpi Motor Gandra</dealer>
+  </vehicle>
+  <vehicle>
+    <vehicle_id>105</vehicle_id>
+    <url>https://www.valpimotor.pt/viaturas/105/Peugeot+Partner</url>
+    <segment>Ligeiro de Mercadorias</segment>
+    <make>Peugeot</make>
+    <model>Partner</model>
+    <version>1.5 BlueHDi Longa</version>
+    <year>2024</year>
+    <registration>2024-12</registration>
+    <mileage_km>30000</mileage_km>
+    <fuel_type>Diesel</fuel_type>
+    <transmission>Manual</transmission>
+    <power_hp>102</power_hp>
+    <seats>2</seats>
+    <body_type>Furgão</body_type>
+    <body_type_code>VLM_frg</body_type_code>
+    <color>Branco</color>
+    <price_eur>17950</price_eur>
+    <price_on_request>false</price_on_request>
+    <availability>Disponível</availability>
+    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/105/N202607061510544916.jpg</cover_image>
+    <images>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/N202607061510544916.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124158001.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124158002.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124159003.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124159004.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124159005.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124200006.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124200007.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124200008.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/105/20251112124201009.jpg</image>
     </images>
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
