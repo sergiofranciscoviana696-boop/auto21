@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-08T17:55:25Z" count="94">
+<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-09T20:18:09Z" count="94">
   <vehicle>
     <vehicle_id>350</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/350/Audi+A3+Sportback</url>
@@ -561,41 +561,6 @@
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
   <vehicle>
-    <vehicle_id>337</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/337/Dacia+Duster</url>
-    <segment>Ligeiro de Passageiros</segment>
-    <make>Dacia</make>
-    <model>Duster</model>
-    <version>1.2 TCe Expression 4x4</version>
-    <year>2025</year>
-    <registration>2025-11</registration>
-    <mileage_km>25000</mileage_km>
-    <fuel_type>Gasolina</fuel_type>
-    <transmission>Manual</transmission>
-    <power_hp>130</power_hp>
-    <seats>5</seats>
-    <body_type>SUV</body_type>
-    <body_type_code>VLP_SUV</body_type_code>
-    <color>Branco</color>
-    <price_eur>23950</price_eur>
-    <price_on_request>false</price_on_request>
-    <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281138193325.jpg</cover_image>
-    <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281138193325.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114435002.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114449904.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114447905.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114446006.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114452213.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114451811.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114454212.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114454809.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/337/N202607281114465914.jpg</image>
-    </images>
-    <dealer>Valpi Motor Gandra</dealer>
-  </vehicle>
-  <vehicle>
     <vehicle_id>174</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/174/Dacia+Sandero</url>
     <segment>Ligeiro de Passageiros</segment>
@@ -709,7 +674,7 @@
     <version>1.5 BlueHDi Longa</version>
     <year>2024</year>
     <registration>2024-06</registration>
-    <mileage_km>56000</mileage_km>
+    <mileage_km>60000</mileage_km>
     <fuel_type>Diesel</fuel_type>
     <transmission>Manual</transmission>
     <power_hp>100</power_hp>
@@ -2832,6 +2797,41 @@
       <image>https://www.auto21.pt/valpi/imagens_viaturas/295/202603031422001936.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/295/202603031422003090.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/295/202603031422012358.jpg</image>
+    </images>
+    <dealer>Valpi Motor Gandra</dealer>
+  </vehicle>
+  <vehicle>
+    <vehicle_id>370</vehicle_id>
+    <url>https://www.valpimotor.pt/viaturas/370/Seat+Ibiza</url>
+    <segment>Ligeiro de Passageiros</segment>
+    <make>Seat</make>
+    <model>Ibiza</model>
+    <version>1.0 TSI FR</version>
+    <year>2024</year>
+    <registration>2024-01</registration>
+    <mileage_km>40000</mileage_km>
+    <fuel_type>Gasolina</fuel_type>
+    <transmission>Manual</transmission>
+    <power_hp>115</power_hp>
+    <seats>5</seats>
+    <body_type>Hatchback</body_type>
+    <body_type_code>VLP_Htckb</body_type_code>
+    <color>Branco</color>
+    <price_eur>18450</price_eur>
+    <price_on_request>false</price_on_request>
+    <availability>Disponível</availability>
+    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200373.jpg</cover_image>
+    <images>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200373.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200470.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200565.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200631.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200786.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200888.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200987.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201013.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201163.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201279.jpg</image>
     </images>
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>
