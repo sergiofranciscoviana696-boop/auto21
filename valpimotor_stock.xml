@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-10T22:12:52Z" count="94">
+<vehicles source="valpimotor.pt + feed Meta" generated="2026-12-11T23:04:17Z" count="94">
   <vehicle>
     <vehicle_id>350</vehicle_id>
     <url>https://www.valpimotor.pt/viaturas/350/Audi+A3+Sportback</url>
@@ -2802,9 +2802,9 @@
   </vehicle>
   <vehicle>
     <vehicle_id>370</vehicle_id>
-    <url>https://www.valpimotor.pt/viaturas/370/Seat+Ibiza</url>
+    <url>https://www.valpimotor.pt/viaturas/370/SEAT+Ibiza</url>
     <segment>Ligeiro de Passageiros</segment>
-    <make>Seat</make>
+    <make>SEAT</make>
     <model>Ibiza</model>
     <version>1.0 TSI FR</version>
     <year>2024</year>
@@ -2820,18 +2820,18 @@
     <price_eur>18450</price_eur>
     <price_on_request>false</price_on_request>
     <availability>Disponível</availability>
-    <cover_image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200373.jpg</cover_image>
+    <cover_image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111249383861_1200.png</cover_image>
     <images>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200373.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200470.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200565.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200631.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200786.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200888.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200987.jpg</image>
-      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201013.jpg</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111249383861_1200.png</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111249517924_1200.png</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111638461142_1200.png</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111638472078_1200.png</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111638499827_1200.png</image>
+      <image>https://auto21.cloud/valpi/imagens_viaturas/370/202612111638502767_1200.png</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201163.jpg</image>
       <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201279.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201350.jpg</image>
+      <image>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201456.jpg</image>
     </images>
     <dealer>Valpi Motor Gandra</dealer>
   </vehicle>

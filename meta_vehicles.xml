@@ -3153,23 +3153,17 @@
 <listing>
 <vehicle_id>370</vehicle_id>
 <vehicle_offer_id>370</vehicle_offer_id>
-<title>Seat Ibiza 1.0 TSI FR</title>
-<description>Seat Ibiza 1.0 TSI FR · 2024 · 40 000 km · Gasolina · Manual</description>
-<url>https://www.valpimotor.pt/viaturas/370/Seat+Ibiza</url>
-<make>Seat</make>
+<title>SEAT Ibiza 1.0 TSI FR</title>
+<description>SEAT Ibiza 1.0 TSI FR · 2024 · 40 000 km · Gasolina · Manual</description>
+<url>https://www.valpimotor.pt/viaturas/370/SEAT+Ibiza</url>
+<make>SEAT</make>
 <model>Ibiza</model>
 <year>2024</year>
 <mileage><value>40000</value><unit>KM</unit></mileage>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200373.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200470.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200565.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200631.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200786.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200888.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063200987.jpg</url><tag>Exterior</tag></image>
-<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201013.jpg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201163.jpg</url><tag>Exterior</tag></image>
 <image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201279.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201350.jpg</url><tag>Exterior</tag></image>
+<image><url>https://www.auto21.pt/valpi/imagens_viaturas/370/2026120911063201456.jpg</url><tag>Exterior</tag></image>
 <body_style>HATCHBACK</body_style>
 <fuel_type>GASOLINE</fuel_type>
 <transmission>MANUAL</transmission>
